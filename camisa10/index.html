@@ -381,10 +381,30 @@ const POS=[
   {n:'Centroavante pivô',d:'Segura de costas, briga com os zagueiros e faz o time jogar.',aff:['FOR','CAB','PAS']},
   {n:'Falso 9',d:'Recua pra armar e aparece de surpresa pra finalizar.',aff:['DRI','VIS','FIN']}]}];
 const SLOTS=[0,1,1,2,2,3,4,4,5,5,6];
-const SMALL=['Athletico-PR','Bahia','Fortaleza','Sport','Ceará','Vitória','América-MG','Chapecoense'];
+const SMALL=['Vasco','Santos','Cruzeiro','Botafogo','Bahia','Athletico-PR','Vitória','Bragantino'];
 const BIG=['Flamengo','Palmeiras','Corinthians','São Paulo','Grêmio','Internacional','Atlético-MG','Fluminense'];
-const ACC=['Coritiba','Goiás','Avaí','Ponte Preta','Guarani','Paysandu','CRB','Vila Nova'];
+const ACC=['Ceará','Fortaleza','Sport','Juventude','Goiás','Avaí','CRB','Vila Nova'];
 const EU=['Real Madrid','Barcelona','Manchester City','Liverpool','Bayern de Munique','PSG','Juventus','Milan'];
+const REAL={
+ 'Flamengo':[['Rossi',80],['Léo Ortiz',79],['Léo Pereira',78],['Varela',76],['Alex Sandro',76],['Jorginho',80],['Arrascaeta',84],['De la Cruz',80],['Luiz Araújo',77],['Samuel Lino',78],['Pedro',81]],
+ 'Palmeiras':[['Weverton',78],['Gustavo Gómez',80],['Murilo',77],['Khellven',74],['Piquerez',77],['Aníbal Moreno',78],['Andreas Pereira',78],['Raphael Veiga',79],['Facundo Torres',78],['Vitor Roque',79],['Flaco López',78]],
+ 'Corinthians':[['Hugo Souza',77],['Gustavo Henrique',75],['André Ramalho',75],['Matheuzinho',75],['Matheus Bidu',73],['Raniele',74],['Breno Bidon',75],['Rodrigo Garro',79],['Memphis Depay',81],['Ángel Romero',74],['Yuri Alberto',77]],
+ 'São Paulo':[['Rafael',77],['Arboleda',77],['Alan Franco',75],['Cédric Soares',74],['Enzo Díaz',74],['Alisson',74],['Marcos Antônio',76],['Oscar',78],['Lucas Moura',79],['Ferreirinha',74],['Calleri',77]],
+ 'Grêmio':[['Tiago Volpi',75],['Kannemann',74],['Wagner Leonardo',73],['João Pedro',72],['Marlon',72],['Dodi',74],['Arthur',77],['Cristaldo',76],['Amuzu',74],['Alysson',72],['Carlos Vinícius',75]],
+ 'Internacional':[['Rochet',78],['Vitão',76],['Mercado',74],['Aguirre',73],['Bernabei',76],['Thiago Maia',75],['Fernando',74],['Alan Patrick',79],['Carbonero',76],['Vitinho',74],['Borré',78]],
+ 'Atlético-MG':[['Everson',77],['Junior Alonso',76],['Lyanco',75],['Natanael',72],['Guilherme Arana',78],['Alan Franco',75],['Gustavo Scarpa',77],['Bernard',74],['Rony',74],['Dudu',76],['Hulk',80]],
+ 'Fluminense':[['Fábio',76],['Thiago Silva',80],['Freytes',74],['Samuel Xavier',73],['Renê',72],['Martinelli',75],['Hércules',75],['Ganso',75],['Jhon Arias',79],['Canobbio',75],['Germán Cano',76]],
+ 'Real Madrid':[['Courtois',89],['Militão',85],['Rüdiger',86],['Carvajal',85],['Álvaro Carreras',80],['Tchouaméni',84],['Valverde',87],['Bellingham',89],['Rodrygo',85],['Vinícius Júnior',90],['Mbappé',91]],
+ 'Barcelona':[['Joan García',83],['Cubarsí',84],['Araújo',84],['Koundé',85],['Balde',82],['Frenkie de Jong',86],['Pedri',89],['Fermín López',82],['Lamine Yamal',90],['Raphinha',88],['Lewandowski',86]],
+ 'Manchester City':[['Donnarumma',88],['Rúben Dias',87],['Gvardiol',85],['Rico Lewis',80],['Aït-Nouri',81],['Rodri',89],['Reijnders',84],['Foden',85],['Cherki',82],['Doku',83],['Haaland',91]],
+ 'Liverpool':[['Alisson',88],['Van Dijk',89],['Konaté',85],['Frimpong',83],['Kerkez',81],['Gravenberch',85],['Mac Allister',86],['Wirtz',88],['Salah',89],['Gakpo',84],['Isak',88]],
+ 'Bayern de Munique':[['Neuer',86],['Upamecano',84],['Tah',84],['Kimmich',87],['Davies',83],['Pavlović',83],['Goretzka',82],['Musiala',88],['Olise',87],['Luis Díaz',86],['Harry Kane',90]],
+ 'PSG':[['Chevalier',82],['Marquinhos',86],['Pacho',84],['Hakimi',87],['Nuno Mendes',86],['Vitinha',88],['João Neves',86],['Fabián Ruiz',84],['Kvaratskhelia',87],['Doué',85],['Dembélé',89]],
+ 'Juventus':[['Di Gregorio',81],['Bremer',84],['Gatti',79],['Kalulu',80],['Cambiaso',80],['Locatelli',82],['Khéphren Thuram',81],['Koopmeiners',81],['Conceição',81],['Yildiz',85],['Vlahović',83]],
+ 'Milan':[['Maignan',87],['Tomori',80],['Gabbia',79],['Saelemaekers',79],['Estupiñán',79],['Modrić',84],['Rabiot',82],['Loftus-Cheek',79],['Pulisic',84],['Rafael Leão',85],['Santiago Giménez',80]]};
+const COACH={'Palmeiras':'Abel Ferreira','Flamengo':'Filipe Luís','Bahia':'Rogério Ceni','Manchester City':'Pep Guardiola','Liverpool':'Arne Slot','Bayern de Munique':'Vincent Kompany','PSG':'Luis Enrique','Barcelona':'Hansi Flick','Milan':'Massimiliano Allegri','Juventus':'Luciano Spalletti'};
+function coachOf(n){return S&&S.lg&&youth0(S.lg.key)?`O técnico do ${S.lg.key==='base'?'Sub-17':'Sub-20'}`:COACH[n]||'O técnico'}
+const realStr=n=>{const r=REAL[n];return r?Math.round(r.reduce((a,x)=>a+x[1],0)/11)-2:null};
 const W='#f4f4f0',K='#151515';
 const CLUBS={
  'Flamengo':['FLA','Mengão','do','no Maracanã','#c8102e',K,'listras',W],'Palmeiras':['PAL','Verdão','do','no Allianz Parque','#006437',W,'liso',W],'Corinthians':['COR','Timão','do','na Neo Química Arena',W,K,'liso',K],'São Paulo':['SAO','Tricolor','do','no Morumbis',W,'#d62828','faixa',W],
@@ -393,6 +413,8 @@ const CLUBS={
  'Guarani':['GUA','Bugre','do','no Brinco de Ouro','#006437',W,'faixa',W],'Paysandu':['PAY','Papão','do','na Curuzu','#38bdf8',W,'listras',W],'CRB':['CRB','Galo da Pajuçara','do','no Rei Pelé','#d62828',W,'listras',W],'Vila Nova':['VIL','Tigre','do','no OBA','#d62828',W,'liso',W],
  'Athletico-PR':['CAP','Furacão','do','na Ligga Arena','#d62828',K,'listras',K],'Bahia':['BAH','Tricolor de Aço','do','na Fonte Nova','#1d4ed8','#d62828','faixa',W],'Fortaleza':['FOR','Leão do Pici','do','no Castelão','#1d4ed8','#d62828','faixa',W],'Sport':['SPT','Leão da Ilha','do','na Ilha do Retiro','#d62828',K,'listras',K],
  'Ceará':['CEA','Vozão','do','no Castelão',K,W,'listras',K],'Vitória':['VIT','Leão da Barra','do','no Barradão','#d62828',K,'faixa',W],'América-MG':['AME','Coelho','do','no Independência','#006437',K,'listras',K],'Chapecoense':['CHA','Chape','da','na Arena Condá','#15803d',W,'liso',W],
+ 'Vasco':['VAS','Gigante da Colina','do','em São Januário',K,W,'faixa',K],'Santos':['SAN','Peixe','do','na Vila Belmiro',W,K,'liso',W],'Cruzeiro':['CRU','Cabuloso','do','no Mineirão','#1d4ed8',W,'liso',W],'Botafogo':['BOT','Glorioso','do','no Nilton Santos',K,W,'listras',K],
+ 'Bragantino':['RBB','Massa Bruta','do','no Nabi Abi Chedid',W,'#d62828','faixa',W],'Juventude':['JUE','Papo','do','no Alfredo Jaconi','#15803d',W,'listras',W],
  'Real Madrid':['RMA','Merengue','do','no Bernabéu',W,'#c9a227','liso',W],'Barcelona':['BAR','Barça','do','no Camp Nou','#1d3c8a','#a50044','listras','#1d3c8a'],'Manchester City':['MCI','City','do','no Etihad','#6cabdd',W,'liso',W],'Liverpool':['LIV','Reds','dos','em Anfield','#c8102e',W,'liso','#c8102e'],
  'Bayern de Munique':['BAY','Bayern','do','na Allianz Arena','#dc052d',W,'liso',W],'PSG':['PSG','PSG','do','no Parque dos Príncipes','#1b2a4a','#da291c','faixa','#1b2a4a'],'Juventus':['JUV','Velha Senhora','da','no Allianz Stadium',W,K,'listras',K],'Milan':['MIL','Rossonero','do','no San Siro','#d62828',K,'listras',W]};
 const LG={
@@ -400,7 +422,7 @@ const LG={
  sub20:{n:'Brasileiro Sub-20',st:'Sub-20',pool:BIG,lo:51,hi:63,age:[17,20]},
  acesso:{n:'Série B',st:'Profissional',pool:ACC,lo:56,hi:67,age:[19,34]},
  prim:{n:'Série A',st:'Profissional',pool:BIG,lo:63,hi:77,age:[19,35]},
- elite:{n:'Liga Europeia',st:'Profissional',pool:EU,lo:72,hi:87,age:[19,35]}};
+ elite:{n:'Liga dos Campeões',st:'Profissional',pool:EU,lo:72,hi:87,age:[19,35]}};
 const ROUNDS=14;
 const DIG=['111101101101111','010110010010111','111001111100111','111001111001111','101101111001001','111100111001111','111100111101111','111001001001001','111101111101111','111101111001111'];
 function kit(n){const C=CLUBS[n];if(C)return{a:C[4],b:C[5],s:C[7],pt:C[6]};const h=hash(n);const a=KITC[h%12];let b=KITC[(h>>>4)%12];if(b===a)b=KITC[(h%12+5)%12];return{a,b,s:(h>>>9)%2?'#f4f4f0':'#151515',pt:['liso','listras','faixa'][(h>>>11)%3]}}
@@ -410,7 +432,7 @@ const STADP=['Arena','Estádio','Caldeirão','Alçapão','Toca','Templo'],STADS=
 const TORC=['Maré Vermelha','Fiel do Cais','Barra da Colina','Força Jovem','Garra do Vale','Muralha Azul','Torcida da Ponte','Os Imortais'];
 const MOTTO=['"Bola recuperada é bola que corre."','"Quem não marca, não joga."','"O passe certo vale mais que o drible bonito."','"Atitude primeiro, talento depois."','"Intensidade os noventa minutos."','"Defesa ganha campeonato."'];
 const STYLE=['gosta de pressionar a saída de bola do adversário','vive de contra-ataques rápidos','troca passes até achar o espaço','aposta na força da bola aérea','fecha a defesa e sai na velocidade'];
-function ident(n){const h=hash(n+'#id');const ab=n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^(AC|Real|Atletico|Uniao) /,'').replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase();const C=CLUBS[n];return{nick:C?C[1]:NICK[h%16],ab:C?C[0]:ab,coach:'Professor '+COACHN[(h>>>4)%12],stad:C?C[3]:'no '+STADP[(h>>>8)%6]+' '+STADS[(h>>>11)%10],torc:C?`torcida ${C[2]} ${C[1]}`:TORC[(h>>>15)%8],motto:MOTTO[(h>>>18)%6],style:STYLE[(h>>>21)%5]}}
+function ident(n){const h=hash(n+'#id');const ab=n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^(AC|Real|Atletico|Uniao) /,'').replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase();const C=CLUBS[n];return{nick:C?C[1]:NICK[h%16],ab:C?C[0]:ab,coach:COACH[n]||'O técnico',stad:C?C[3]:'no '+STADP[(h>>>8)%6]+' '+STADS[(h>>>11)%10],torc:C?`torcida ${C[2]} ${C[1]}`:TORC[(h>>>15)%8],motto:MOTTO[(h>>>18)%6],style:STYLE[(h>>>21)%5]}}
 function crest(n,sz=22,tag){const k=kit(n);if(tag)return`<svg width="${sz}" height="${Math.round(sz*1.3)}" viewBox="0 0 24 31" aria-hidden="true"><path d="M2 2h20v10c0 8-5 12-10 14C7 24 2 20 2 12z" fill="${k.a}" stroke="${k.b}" stroke-width="2"/>${k.pt==='faixa'?`<path d="M2 11h20" stroke="${k.b}" stroke-width="4"/>`:`<path d="M12 3v22" stroke="${k.b}" stroke-width="3"/>`}<path d="M2 2h20v10c0 8-5 12-10 14C7 24 2 20 2 12z" fill="none" stroke="#050a1c" stroke-width="1"/><rect x="2.5" y="22.5" width="19" height="8" fill="#0b1430" stroke="${k.b}" stroke-width="1"/><text x="12" y="29" text-anchor="middle" font-family="Silkscreen,monospace" font-size="6" fill="#fff">${ident(n).ab}</text></svg>`;return`<svg width="${sz}" height="${Math.round(sz*1.15)}" viewBox="0 0 24 28" aria-hidden="true"><path d="M2 2h20v10c0 8-5 12-10 14C7 24 2 20 2 12z" fill="${k.a}" stroke="${k.b}" stroke-width="2"/>${k.pt==='faixa'?`<path d="M2 11h20" stroke="${k.b}" stroke-width="4"/>`:`<path d="M12 3v22" stroke="${k.b}" stroke-width="3"/>`}<path d="M2 2h20v10c0 8-5 12-10 14C7 24 2 20 2 12z" fill="none" stroke="#050a1c" stroke-width="1"/></svg>`}
 const short=n=>n.replace(/ (FC|EC|AC|SC|CF|SV)$/,'').replace('Bayern de Munique','Bayern').replace('Manchester City','Man. City');
 
@@ -514,17 +536,18 @@ const GI=['F','D','C','C+','B','B+','A','A+'];
 const youth=()=>S.lg.key==='base'||S.lg.key==='sub20';
 const stage=()=>LG[S.lg.key].st;
 const when=()=>`${stage()} · ano ${S.yr}`;
-function teamStr(n,key){const T=LG[key];return T.lo+hash(n+key)%(T.hi-T.lo+1)}
+function teamStr(n,key){if(!youth0(key)&&REAL[n])return realStr(n);const T=LG[key];return T.lo+hash(n+key)%(T.hi-T.lo+1)}
 function sched(n){const a=[...Array(n).keys()],rs=[];for(let r=0;r<n-1;r++){const m=[];for(let i=0;i<n/2;i++){const x=a[i],y=a[n-1-i];m.push(r%2?[y,x]:[x,y])}rs.push(m);a.splice(1,0,a.pop())}return [...rs,...rs.map(m=>m.map(([x,y])=>[y,x]))]}
 function pois(l){const L=Math.exp(-l);let k=0,p=1;do{k++;p*=Math.random()}while(p>L);return k-1}
 function myTeam(){return S.lg.teams[S.lg.me]}
 function genSquad(club,str,key){
  const eu=key==='elite',T=LG[key];
+ if(!youth0(key)&&REAL[club])return SLOTS.map((pos,i)=>({n:REAL[club][i][0],pos,o:REAL[club][i][1],age:R(21,33),lk:rlook(true),num:[1,3,4,2,6,5,8,10,7,11,9][i],real:1}));
  return SLOTS.map((pos,i)=>({n:`${pick(eu?FIRSTE:FIRST)} ${pick(eu?LASTE:LAST)}`,pos,o:clamp(str+R(-6,5),35,95),age:R(T.age[0],T.age[1]),lk:rlook(!youth0(key)),num:[1,3,4,2,6,5,8,10,7,11,9][i]}));
 }
 const youth0=k=>k==='base'||k==='sub20';
 function setLeague(key,club,keepYr){
- const teams=LG[key].pool.map(n=>{const str=clamp(teamStr(n,key)+R(-2,2),30,95);return{n,str,P:0,W:0,D:0,L:0,GF:0,GA:0,Pts:0,form:[],sq:genSquad(n,str,key)}});
+ const teams=LG[key].pool.map(n=>{const str=!youth0(key)&&REAL[n]?realStr(n):clamp(teamStr(n,key)+R(-2,2),30,95);return{n,str,P:0,W:0,D:0,L:0,GF:0,GA:0,Pts:0,form:[],sq:genSquad(n,str,key)}});
  S.lg={key,teams,sch:sched(8),round:0,me:teams.findIndex(t=>t.n===club)};
  const p=S.p;if(p.club!==club){p.club=club;p.rep.trust=key==='base'?34:R(30,42);p.rep.team=R(40,52);p.wonSpot=false}
  p.ss={gp:0,st:0,min:0,g:0,a:0,rt:0,cs:0,best:null,games:[]};
@@ -567,7 +590,7 @@ function addXP(n){const p=S.p;p.xp+=n;while(p.xp>=15){p.xp-=15;p.tp++}}
 function news(cat,title,body,o={}){S.news.unshift({cat,title,body,w:`${when()} · ${S.lg.round<ROUNDS?'rodada '+(S.lg.round+1):'fim de temporada'}`,id:Date.now()+''+Math.random(),...o});S.news=S.news.slice(0,80)}
 function mile(t){S.miles.unshift({w:when(),t});S.miles=S.miles.slice(0,40);if(MILES)MILES.push(t)}
 function welcome(club){const I=ident(club),t=myTeam(),vt=[...t.sq].sort((a,b)=>b.age-a.age)[0];
- news('ves','Uma voz do vestiário',`${vt.n}, veterano do ${club}, recebe você: "Aqui ninguém joga sozinho. É assim que a gente representa a ${I.torc} ${I.stad}." ${I.coach} repete no vestiário: ${I.motto}`);
+ news('ves','Uma voz do vestiário',`${vt.n}, veterano do ${club}, recebe você: "Aqui ninguém joga sozinho. É assim que a gente representa a ${I.torc} ${I.stad}." ${coachOf(club)} repete no vestiário: ${I.motto}`);
  news('ves',`Bem-vindo ao ${club}`,`O ${I.nick} ${I.style}. Em casa, ${I.stad}, quem empurra é a ${I.torc}.`)}
 const FXN={pop:'Popularidade',trust:'Confiança do técnico',team:'Relação com o elenco',scout:'Interesse dos olheiros',energy:'Energia',heat:'Rivalidade',xp:'XP'};
 function applyFx(fx){const p=S.p;for(const [k,v] of fx){if(k.startsWith('a:')){const a=k.slice(2);p.attr[a]=Math.min(99,p.attr[a]+v)}else if(k==='energy')p.energy=clamp(p.energy+v,0,100);else if(k==='xp')addXP(v);else if(k==='heat'){if(p.rival)p.rival.heat=clamp(p.rival.heat+v,0,100)}else p.rep[k]=clamp(p.rep[k]+v,0,100)}}
@@ -588,7 +611,7 @@ function startCareer(){
  const p=S.p;
  setLeague('base',club);p.clubs.push(club);
  p.best=ovr(p);p.oh.push({o:ovr(p),s:'Base 1'});p.rh.push(p.rank);
- welcome(club);news('ves',`Primeiro treino com ${ident(club).coach}`,`"Você chegou com ${ovr(p)} de geral. Começa no banco, mas a vaga é de quem treinar mais. Mostra serviço." O técnico deixou claro que a vaga se conquista jogo a jogo.`);
+ welcome(club);news('ves','Primeiro treino',`"Você chegou com ${ovr(p)} de geral. Começa no banco, mas a vaga é de quem treinar mais. Mostra serviço." O técnico deixou claro que a vaga se conquista jogo a jogo.`);
  if(p.rival)news('olh',`O nome a ser batido: ${p.rival.n}`,`Os sites de base colocam ${p.rival.n}, ${POS[p.rival.pos].n.toLowerCase()} do ${p.rival.club}, como o melhor da sua posição na liga. Você aparece em #${p.rank}. Outras rivalidades podem surgir pelo ranking, pela vaga no time ou pelas suas respostas.`);
  mile('Primeiro contrato de base');
  save();tab='inicio';render();window.scrollTo(0,0);
@@ -994,7 +1017,7 @@ function finish(){
   if(M.rt>=7.6||M.g>=2)news('gaz',`${p.sur.toUpperCase()} SE DESTACA CONTRA O ${M.opp.n.toUpperCase()}`,`${p.name} ${p.sur} terminou com ${bits||'boa atuação'} em ${min} minutos ${win?'na vitória':loss?'na derrota':'no empate'} por ${M.gs} a ${M.gt}. A nota ${M.gr} reconhece o desempenho dentro do seu nível e papel.`,{fx:[['pop',Math.max(1,popd)],['scout',2]]});
   const ir=p.energy<45?(45-p.energy)/100*.5+.02:.012;
   if(Math.random()<ir){p.inj=R(1,4);M.inj=p.inj;news('med',`${p.name} ${p.sur}: ${p.inj>2?'lesão moderada':'lesão leve'}`,`Você sofreu uma lesão muscular após ${R(10,Math.max(11,min))} minutos. Energia: ${Math.round(p.energy)}/100. Fora por ${p.inj} ${p.inj>1?'jogos':'jogo'}; repouso e recuperação reduzem o desgaste.`)}
-  const o=ovr(p),co=ident(mt.n).coach;
+  const o=ovr(p),co=coachOf(mt.n);
   if(!p.wonSpot&&role()==='st'&&M.on>0){p.wonSpot=true;mile('Você conquistou a vaga de titular');news('ves','Você conquistou a vaga de titular',`${co}: "Não tem como deixar fora quem joga assim. A partir da próxima rodada, a camisa ${p.num} começa jogando."`,{fx:[['trust',3]]})}
   else if(M.rt>=8.3)news('ves','O técnico elogia sua atuação',`${co}: "Nota ${M.gr} contra o ${M.opp.n}. É disso que o time precisa. Continua assim."`);
   else if(M.rt<5.6)news('ves','O técnico cobra mais',`${co}: "Você sumiu do jogo contra o ${M.opp.n}. Quero mais intensidade no treino desta semana."`);
@@ -1056,7 +1079,7 @@ function maybeDecision(win,loss,rt){
  const p=S.p,R1=S.lg.round+1;if(S.news.some(n=>n.dec&&!n.done))return;
  if(p.streak>=3&&!p.streakDec){p.streakDec=1;news('ves',`${p.streak===3?'Três':p.streak} derrotas seguidas`,`O vestiário do ${myTeam().n} está em silêncio. Alguém precisa fazer alguma coisa.`,{dec:[['Convocar reunião do elenco','Você ainda não tem tanta voz no grupo, mas a atitude conta.',[['trust',1],['team',3]]],['Focar no próprio jogo','Cuidar dos seus números e deixar o resto com o técnico.',[['pop',1],['team',-2]]],['Treinar dobrado','Ficar depois do treino, mesmo cansado.',[['energy',-12],['xp',10]]]]});return}
  if(p.streak===0)p.streakDec=0;
- if(rt<6.1&&!p.coachDec&&Math.random()<.6){p.coachDec=1;const co=ident(myTeam().n).coach,kk=Object.entries(POS[p.pos].w).sort((a,b)=>b[1]-a[1])[0][0];
+ if(rt<6.1&&!p.coachDec&&Math.random()<.6){p.coachDec=1;const co=coachOf(myTeam().n),kk=Object.entries(POS[p.pos].w).sort((a,b)=>b[1]-a[1])[0][0];
   news('ves',`${co} cobra consistência`,`"Precisamos de atuações mais regulares para planejar seus minutos." O técnico quer uma resposta.`,{dec:[['Pedir treinos extras',`Ficar depois do treino trabalhando os fundamentos. (+1 ${ATTR[kk]})`,[['trust',2],['a:'+kk,1]]],['Aceitar a crítica','Ouvir em silêncio e mostrar resposta em campo. O técnico valoriza essa postura.',[['trust',3]]],['Discordar','"O problema é o esquema, não eu."',[['trust',-4],['pop',1]]]]});return}
  const nx=S.lg.round+1<ROUNDS?(()=>{const f=S.lg.sch[S.lg.round+1].find(m=>m.includes(S.lg.me));return S.lg.teams[f[0]===S.lg.me?f[1]:f[0]]})():null;
  if(nx&&p.rival&&p.rival.club===nx.n&&Math.random()<.6){const rn=p.rival.n;news('red',`${rn.split(' ').pop()} provoca antes do jogo`,`"Da última vez ele teve sorte. Agora é diferente." A declaração de ${rn} antecipa a rodada ${R1+1}.`,{dec:[['Ignorar','Deixar a resposta para o campo.',[['trust',2],['team',2],['heat',-10]]],['Responder com respeito','Elogiar o rival e falar do grupo.',[['pop',1],['heat',5]]],['Provocar de volta','"Vamos ver quem sai sorrindo."',[['pop',3],['trust',-2],['heat',15]]]]});return}
